@@ -1,0 +1,57 @@
+/**
+ * GLOBAL PREMIUM ELEGANT THEME
+ */
+
+:root {
+  /* 🎨 Elegant Primary — Soft Rose Gold */
+  --ifm-color-primary: #c67387;
+  --ifm-color-primary-dark: #ad5f72;
+  --ifm-color-primary-darker: #944b5d;
+  --ifm-color-primary-darkest: #7a3a4a;
+  --ifm-color-primary-light: #d88da1;
+  --ifm-color-primary-lighter: #e6a7bb;
+  --ifm-color-primary-lightest: #f6c8d8;
+
+  /* 🌸 Soft Blush Background (Luxury Paris Look) */
+  --ifm-background-color: #f7f5f6;
+  --ifm-navbar-background-color: #ffffff;
+
+  /* ✨ Elegant Text */
+  --ifm-font-family-base: "Inter", "Poppins", "Segoe UI", sans-serif;
+  --ifm-link-color: #c67387;
+
+  /* Card Shadows—Soft Elegant */
+  --ifm-card-background-color: #ffffff;
+  --ifm-card-border-color: #e8e4e6;
+
+  /* Code Highlight */
+  --docusaurus-highlighted-code-line-bg: #f3e8ed;
+}
+
+/* 🌙 DARK MODE — Ultra Elegant Black + Gold */
+[data-theme='dark'] {
+  /* 🌑 Background: Deep Charcoal */
+  --ifm-background-color: #0e0e11;
+  --ifm-navbar-background-color: #141418;
+
+  /* ✨ Gold Accent — Luxury */
+  --ifm-color-primary: #d4b26e;
+  --ifm-color-primary-dark: #b19250;
+  --ifm-color-primary-darker: #8c7338;
+  --ifm-color-primary-darkest: #6a5527;
+  --ifm-color-primary-light: #e0c88c;
+  --ifm-color-primary-lighter: #eeddaa;
+  --ifm-color-primary-lightest: #faeec9;
+
+  --ifm-link-color: #d4b26e;
+
+  --docusaurus-highlighted-code-line-bg: rgba(255, 220, 150, 0.12);
+
+  /* Cards */
+  --ifm-card-background-color: #18181d;
+  --ifm-card-border-color: #2a2a30;
+}
+
+html {
+  font-family: var(--ifm-font-family-base);
+}
